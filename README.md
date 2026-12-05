@@ -723,6 +723,7 @@ flowchart TB
     T3["Caída de desempeño real"] --> R
     T4["10 o más casos huérfanos nuevos confirmados<br/>o nueva versión de HPO/Orphanet"] --> R
     R -->|"Sí"| D["DAG entrenamiento: E5 a E8"]
+    R -->|"No: falsa alarma o causa en la fuente"| N["Se documenta en un issue<br/>y se sigue monitoreando"]
     D --> G{"¿Supera el quality gate<br/>y al champion?"}
     G -->|"Sí"| A["Aprobación del comité: E9"]
     G -->|"No"| K["Se mantiene el champion<br/>y se documenta el análisis"]
